@@ -1,0 +1,11 @@
+Image,Detected Bottles,Average Confidence
+3 bottle.jpg,3,0.884528378645579
+2 bottles.jpg,2,0.93547523021698
+other angle.jpg,4,0.8886546194553375
+multi bottles.jpg,8,0.6698365435004234
+full bottle.jpe,1,0.9473472237586975
+two bottles.jpe,2,0.9163500666618347
+one plastic bottle.jpg,1,0.9445661306381226
+multiple plastic bottle.jpg,8,0.7747356593608856
+crushed bottle.jpg,1,0.9129733443260193
+plastic bottle.jpe,1,0.9441015720367432

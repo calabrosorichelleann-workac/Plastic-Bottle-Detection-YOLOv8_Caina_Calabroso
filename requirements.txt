@@ -1,0 +1,9 @@
+﻿ultralytics==8.4.249
+opencv-python
+matplotlib
+numpy
+pandas
+PyYAML
+Pillow
+torch
+torchvision
